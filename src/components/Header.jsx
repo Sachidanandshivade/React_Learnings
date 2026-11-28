@@ -23,7 +23,7 @@ const Header = () => {
                     <li className="px-4"><Link to="/grocery">Grocery</Link></li>
                     <li className="px-4">Online Status: {status ? "online": "offline"}</li>
                     <button className="" onClick={()=> btnName === "Login"?setBtnName("LogOut"):setBtnName("Login")}>{btnName}</button>
-                    <li className="px-4">{loggedInUser}</li>
+                    <li className="px-4">{data.loggedInUser}</li>
                 </ul>
             </div>
          </div>

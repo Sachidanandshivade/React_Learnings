@@ -1,4 +1,4 @@
-import React , {lazy,Suspense} from "react";
+import React , {lazy,Suspense,useState,useEffect} from "react";
 import ReactDOM from "react-dom/client";
 import Header from "./components/Header.jsx";
 import Body from "./components/Body.jsx";
@@ -20,6 +20,7 @@ const AppLayout = () => {
         setUserName(data.name);
     },[]);
 
+    
     return (
      <UseContext.Provider value={{loggedInUser: userName , setUserName}}>
     <div className="app">
